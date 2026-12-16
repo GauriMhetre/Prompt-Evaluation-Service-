@@ -1,0 +1,12 @@
+[
+  {
+    "id": "summarize-http",
+    "prompt": "Explain what an HTTP 404 status code means in one sentence.",
+    "expected_keywords": ["not found", "resource"]
+  },
+  {
+    "id": "python-list-comp",
+    "prompt": "Give a one-line Python list comprehension to square numbers 1 to 5.",
+    "expected_keywords": ["for", "in", "range"]
+  }
+]
